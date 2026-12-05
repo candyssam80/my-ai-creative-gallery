@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My AI Creative Gallery</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #222;
+      background: #fafafa;
+    }
+
+    header {
+      background: #fff;
+      padding: 25px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+    }
+
+    nav a {
+      display: inline-block;
+      margin: 8px 12px;
+      color: #333;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .intro {
+      text-align: center;
+      padding: 55px 20px;
+    }
+
+    .intro h2 {
+      font-size: 28px;
+    }
+
+    .gallery {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .work {
+      background: white;
+      border: 1px solid #eee;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .thumbnail {
+      height: 220px;
+      background: linear-gradient(135deg, #c5b4ed, #8fb6d8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      color: white;
+      font-weight: bold;
+    }
+
+    .work h3, .work p {
+      margin: 15px;
+    }
+
+    .work p {
+      color: #666;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 35px;
+      margin-top: 50px;
+      background: #fff;
+      color: #777;
+    }
+
+    @media (max-width: 700px) {
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>My AI Creative Gallery</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#gallery">AI Gallery</a>
+      <a href="#awards">Awards</a>
+      <a href="#about">About Me</a>
+    </nav>
+  </header>
+
+  <section class="intro" id="home">
+    <h2>Welcome to My Creative World</h2>
+    <p>AI 이미지와 영상을 통해 나만의 작품 세계를 만들어 갑니다.</p>
+  </section>
+
+  <main id="gallery">
+    <div class="gallery">
+      <article class="work">
+        <div class="thumbnail">AI IMAGE 01</div>
+        <h3>AI 이미지 작품 01</h3>
+        <p>작품 설명을 추가할 예정입니다.</p>
+      </article>
+
+      <article class="work">
+        <div class="thumbnail">AI IMAGE 02</div>
+        <h3>AI 이미지 작품 02</h3>
+        <p>작품 설명을 추가할 예정입니다.</p>
+      </article>
+
+      <article class="work">
+        <div class="thumbnail">AI VIDEO 01</div>
+        <h3>AI 영상 작품 01</h3>
+        <p>영상 재생 기능을 추가할 예정입니다.</p>
+      </article>
+    </div>
+  </main>
+
+  <section class="intro" id="awards">
+    <h2>Awards & Exhibition</h2>
+    <p>2025 ICD 브론즈 수상</p>
+    <p>2025 학과 AI 영상·생성이미지 공모 챌린지 은상</p>
+    <p>2026 ICD 출품</p>
+  </section>
+
+  <section class="intro" id="about">
+    <h2>About Me</h2>
+    <p>서울사이버대학교 AI크리에이터학과 3학년</p>
+    <p>현재 학과회장 · 초등 방과후 컴퓨터 강사 경력 7년</p>
+  </section>
+
+  <footer>
+    My AI Creative Gallery
+  </footer>
+</body>
+</html>
