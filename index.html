@@ -4,233 +4,196 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My AI Creative Gallery</title>
+  <meta name="description" content="꿈의시간 스튜디오의 AI 이미지, 영상, 캐릭터 디자인 포트폴리오">
+  <title>Home | My AI Creative Gallery</title>
   <style>
     * { box-sizing: border-box; }
-
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
-      color: #222;
-      background: #fafafa;
+      font-family: "Malgun Gothic", Arial, sans-serif;
+      background: #f8f7fb;
+      color: #292536;
+      line-height: 1.7;
     }
-
     header {
       background: #fff;
-      padding: 25px;
       text-align: center;
-      border-bottom: 1px solid #ddd;
+      padding: 24px 16px 16px;
+      border-bottom: 1px solid #e8e2ef;
     }
-
-    header h1 {
-      margin: 0 0 10px;
-      font-size: 32px;
+    header h1 { margin: 0; font-size: 30px; }
+    .studio { color: #7c619d; font-size: 14px; letter-spacing: 2px; }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      margin-top: 16px;
     }
-
     nav a {
+      color: #4d425d;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    nav a:hover, nav a.active { color: #8a5bb5; }
+    .banner { width: 100%; display: block; }
+    .welcome {
+      max-width: 900px;
+      margin: auto;
+      padding: 65px 20px 45px;
+      text-align: center;
+    }
+    .welcome h2 { font-size: 32px; margin-bottom: 12px; }
+    .welcome p { color: #625b6b; }
+    .logo { width: 170px; max-width: 70%; margin-bottom: 18px; }
+    .section {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 30px 20px 65px;
+    }
+    .section h2 { text-align: center; font-size: 27px; }
+    .section-lead { text-align: center; color: #716979; margin-bottom: 30px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .card {
+      display: block;
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 5px 24px rgba(44, 32, 66, .07);
+      transition: transform .2s;
+    }
+    .card:hover { transform: translateY(-5px); }
+    .card img {
+      width: 100%;
+      height: 245px;
+      object-fit: cover;
+      display: block;
+    }
+    .card-content { padding: 20px; }
+    .card h3 { margin: 0 0 8px; font-size: 19px; }
+    .card p { margin: 0; color: #736b7d; font-size: 14px; }
+    .project {
+      max-width: 950px;
+      margin: 0 auto 60px;
+      padding: 24px;
+      background: #fff;
+      border-radius: 18px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .project img { width: 100%; border-radius: 12px; }
+    .project h2 { margin-top: 6px; }
+    .tag { color: #8765a3; font-size: 13px; font-weight: bold; }
+    .button {
       display: inline-block;
-      margin: 8px 12px;
-      color: #333;
+      margin-top: 16px;
+      padding: 11px 20px;
+      background: #74558f;
+      color: white;
+      border-radius: 9px;
       text-decoration: none;
       font-weight: bold;
     }
-
-    .intro {
-      text-align: center;
-      padding: 55px 20px;
-    }
-
-    .intro h2 {
-      font-size: 28px;
-    }
-
-    .gallery {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 20px;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 25px;
-    }
-
-    .work {
-      background: white;
-      border: 1px solid #eee;
-      border-radius: 12px;
-      overflow: hidden;
-    }
-
-    .thumbnail {
-      height: 220px;
-      background: linear-gradient(135deg, #c5b4ed, #8fb6d8);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 22px;
-      color: white;
-      font-weight: bold;
-    }
-
-    .work h3, .work p {
-      margin: 15px;
-    }
-
-    .work p {
-      color: #666;
-      font-size: 14px;
-    }
-
     footer {
+      padding: 35px 20px;
       text-align: center;
-      padding: 35px;
-      margin-top: 50px;
-      background: #fff;
-      color: #777;
+      background: #292336;
+      color: #ddd3e8;
+      font-size: 13px;
     }
-
-    @media (max-width: 700px) {
-      .gallery {
-        grid-template-columns: 1fr;
-      }
+    @media (max-width: 750px) {
+      header h1 { font-size: 24px; }
+      .welcome h2 { font-size: 26px; }
+      .cards { grid-template-columns: 1fr; }
+      .project { grid-template-columns: 1fr; margin: 0 20px 45px; }
+      .card img { height: 230px; }
     }
   </style>
 </head>
-
 <body>
   <header>
+    <div class="studio">DREAMTIME STUDIO · 꿈의시간 스튜디오</div>
     <h1>My AI Creative Gallery</h1>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#gallery">AI Gallery</a>
-      <a href="#awards">Awards</a>
-      <a href="#about">About Me</a>
+    <nav aria-label="주 메뉴">
+      <a class="active" href="index.html">Home</a>
+      <a href="images.html">AI Image Gallery</a>
+      <a href="videos.html">AI Video Gallery</a>
+      <a href="awards.html">Awards & Exhibition</a>
+      <a href="about.html">About Me</a>
     </nav>
   </header>
 
-<div style="max-width: 1400px; margin: 0 auto;">
-  <img src="studio-banner.webp" alt="꿈의시간 스튜디오 배너" style="width: 100%; height: auto; display: block;">
-</div>
-  
-  <section class="intro" id="home">
-    <h2>Welcome to My Creative World</h2>
-    <p>AI 이미지와 영상을 통해 나만의 작품 세계를 만들어 갑니다.</p>
-  </section>
+  <img class="banner" src="studio-banner.webp" alt="꿈의시간 스튜디오 배너">
 
-  
-<main id="gallery">
-  <section class="intro">
-    <h2>AI Image Gallery</h2>
-    <p>상상이 작품이 되는 순간, AI로 표현한 창작 갤러리</p>
-  </section>
+  <main>
+    <section class="welcome">
+      <img class="logo" src="studio-logo.png" alt="꿈의시간 스튜디오 로고">
+      <h2>Welcome to My Creative World</h2>
+      <p>
+        상상과 기술이 만나 새로운 이야기가 탄생하는 곳.<br>
+        AI 이미지와 영상으로 인간, 세계, 그리고 가능성에 대한 질문을 표현합니다.
+      </p>
+    </section>
 
-  <div class="gallery">
-    <article class="work">
-      <img src="art01.png" alt="수상 작품" style="width:100%;height:240px;object-fit:cover;cursor:pointer;" onclick="window.open(this.src)">
-      <h3>AI Art 01 · 수상 작품</h3>
-      <p>2025 ICD 브론즈상 · 학과 AI 공모 챌린지 은상</p>
-    </article>
+    <section class="section">
+      <h2>Explore My Portfolio</h2>
+      <p class="section-lead">작품과 창작 활동을 둘러보세요.</p>
 
-    <article class="work">
-      <img src="art02.png" alt="AI 작품 2" style="width:100%;height:240px;object-fit:cover;cursor:pointer;" onclick="window.open(this.src)">
-      <h3>AI Art 02</h3>
-      <p>AI 창작 작품</p>
-    </article>
+      <div class="cards">
+        <a class="card" href="images.html">
+          <img src="art01.png" alt="감시와 각성의 경계">
+          <div class="card-content">
+            <h3>AI Image Gallery</h3>
+            <p>감시와 각성의 경계 외 AI 창작 이미지와 캐릭터 콘셉트 아트</p>
+          </div>
+        </a>
 
-    <article class="work">
-      <img src="art03.png" alt="AI 작품 3" style="width:100%;height:240px;object-fit:cover;cursor:pointer;" onclick="window.open(this.src)">
-      <h3>AI Art 03</h3>
-      <p>AI 창작 작품</p>
-    </article>
+        <a class="card" href="videos.html">
+          <img src="art06.png" alt="명령 너머">
+          <div class="card-content">
+            <h3>AI Video Gallery</h3>
+            <p>상상을 움직이는 이야기로 표현한 AI 영상 작품 3편</p>
+          </div>
+        </a>
 
-    <article class="work">
-      <img src="art04.png" alt="AI 작품 4" style="width:100%;height:240px;object-fit:cover;cursor:pointer;" onclick="window.open(this.src)">
-      <h3>AI Art 04</h3>
-      <p>AI 창작 작품</p>
-    </article>
+        <a class="card" href="awards.html">
+          <img src="award01.jpg" alt="수상 기념사진">
+          <div class="card-content">
+            <h3>Awards & Exhibition</h3>
+            <p>2025 ICD 브론즈상 및 학과 AI 공모 챌린지 은상</p>
+          </div>
+        </a>
+      </div>
+    </section>
 
-    <article class="work">
-      <img src="art05.png" alt="AI 작품 5" style="width:100%;height:240px;object-fit:cover;cursor:pointer;" onclick="window.open(this.src)">
-      <h3>AI Art 05</h3>
-      <p>AI 창작 작품</p>
-    </article>
-
-    <article class="work">
-      <img src="art06.png" alt="AI 작품 6" style="width:100%;height:240px;object-fit:cover;cursor:pointer;" onclick="window.open(this.src)">
-      <h3>AI Art 06</h3>
-      <p>AI 창작 작품</p>
-    </article>
-
-    <article class="work">
-      <img src="character01.png" alt="캐릭터 시트" style="width:100%;height:240px;object-fit:contain;background:#f5f5f5;cursor:pointer;" onclick="window.open(this.src)">
-      <h3>Character Design</h3>
-      <p>AI 캐릭터 디자인 시트</p>
-    </article>
-  </div>
-</main>
-
-
-  
-  <section class="intro" id="videos">
-  <h2>AI Video Gallery</h2>
-  <p>상상을 움직이는 이야기로 표현한 AI 영상 작품들입니다.</p>
-</section>
-
-<div class="gallery">
-  <article class="work">
-    <iframe
-      src="https://www.youtube.com/embed/fXeSCZA1Msc"
-      title="AI 영상 작품 01"
-      style="width:100%;height:260px;border:0;"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-    </iframe>
-    <h3>AI Video 01</h3>
-    <p>AI 영상 창작 작품</p>
-  </article>
-
-  <article class="work">
-    <iframe
-      src="https://www.youtube.com/embed/TqZ2SeJkAWA"
-      title="AI 영상 작품 02"
-      style="width:100%;height:260px;border:0;"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-    </iframe>
-    <h3>AI Video 02 · Shorts</h3>
-    <p>AI 쇼츠 영상 창작 작품</p>
-  </article>
-
-  <article class="work">
-    <iframe
-      src="https://www.youtube.com/embed/Z0ROzSS8598"
-      title="AI 영상 작품 03"
-      style="width:100%;height:260px;border:0;"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-    </iframe>
-    <h3>AI Video 03</h3>
-    <p>AI 영상 창작 작품</p>
-  </article>
-</div>
-
-  
-  <section class="intro" id="awards">
-    <h2>Awards & Exhibition</h2>
-    <p>2025 ICD 브론즈 수상</p>
-    <p>2025 학과 AI 영상·생성이미지 공모 챌린지 은상</p>
-    <p>2026 ICD 출품</p>
-    <img src="award01.jpg" alt="수상 기념사진" style="width:90%;max-width:650px;height:auto;margin-top:25px;border-radius:12px;">
-  </section>
-
-  <section class="intro" id="about">
-    <h2>About Me</h2>
-    <img src="studio-logo.png" alt="꿈의시간 스튜디오 로고" style="display:block;width:80%;max-width:350px;height:auto;margin:25px auto;border-radius:12px;">
-    <p>서울사이버대학교 AI크리에이터학과 3학년</p>
-    <p>현재 학과회장 · 초등 방과후 컴퓨터 강사 경력 7년</p>
-  </section>
+    <section class="project">
+      <img src="당신을 용서해 주세요, 황금빛의 이야기.png"
+           alt="기획 중인 작품 잊어버린 마법 콘셉트 포스터">
+      <div>
+        <div class="tag">UPCOMING PROJECT · 기획 중</div>
+        <h2>잊어버린 마법</h2>
+        <p>하나의 그림이, 다시 세상을 깨우는 이야기.</p>
+        <p>
+          현재 구상 중인 판타지 창작 프로젝트입니다.
+          등장인물 미르의 캐릭터 설정과 작품의 세계관을
+          시각적으로 구체화하고 있습니다.
+        </p>
+        <a class="button" href="images.html">프로젝트 살펴보기</a>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    My AI Creative Gallery
+    DREAMTIME STUDIO · My AI Creative Gallery
   </footer>
 </body>
 </html>
