@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="꿈의시간 스튜디오 창작 프로젝트 갤러리">
+  <title>Creative Projects | My AI Creative Gallery</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Malgun Gothic", Arial, sans-serif;
+      background: #f8f7fb;
+      color: #292536;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #fff;
+      text-align: center;
+      padding: 24px 16px 16px;
+      border-bottom: 1px solid #e8e2ef;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 30px;
+    }
+
+    .studio {
+      color: #7c619d;
+      font-size: 14px;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      margin-top: 16px;
+    }
+
+    nav a {
+      color: #4d425d;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #8a5bb5;
+    }
+
+    .intro {
+      max-width: 850px;
+      margin: auto;
+      padding: 60px 20px 35px;
+      text-align: center;
+    }
+
+    .intro h2 {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .intro p {
+      color: #706879;
+    }
+
+    .projects {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 20px 80px;
+    }
+
+    .project {
+      background: #fff;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 5px 24px rgba(44, 32, 66, .07);
+      margin-bottom: 35px;
+    }
+
+    .project-header {
+      padding: 32px 32px 12px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 5px 12px;
+      background: #eee5f5;
+      color: #78578e;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .project h3 {
+      margin: 16px 0 8px;
+      font-size: 27px;
+    }
+
+    .subtitle {
+      color: #756b80;
+      font-size: 16px;
+    }
+
+    .description {
+      padding: 0 32px 25px;
+      color: #51495d;
+    }
+
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      padding: 0 32px 32px;
+    }
+
+    .image-card {
+      background: #f5f2f8;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .image-card img {
+      width: 100%;
+      height: 340px;
+      object-fit: contain;
+      display: block;
+      cursor: pointer;
+    }
+
+    .image-card p {
+      padding: 14px 18px;
+      margin: 0;
+      background: #fff;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .future {
+      border: 2px dashed #d7c9e3;
+      border-radius: 18px;
+      text-align: center;
+      padding: 42px 20px;
+      color: #82748e;
+    }
+
+    .future h3 {
+      color: #5b4b69;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      padding: 35px 20px;
+      text-align: center;
+      background: #292336;
+      color: #ddd3e8;
+      font-size: 13px;
+    }
+
+    @media (max-width: 750px) {
+      header h1 { font-size: 24px; }
+      .intro h2 { font-size: 27px; }
+      .image-grid { grid-template-columns: 1fr; }
+      .project-header { padding: 24px 20px 12px; }
+      .description { padding: 0 20px 20px; }
+      .image-grid { padding: 0 20px 24px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="studio">DREAMTIME STUDIO · 꿈의시간 스튜디오</div>
+    <h1>My AI Creative Gallery</h1>
+
+    <nav aria-label="주 메뉴">
+      <a href="index.html">Home</a>
+      <a href="images.html">AI Image Gallery</a>
+      <a href="videos.html">AI Video Gallery</a>
+      <a class="active" href="projects.html">Creative Projects</a>
+      <a href="awards.html">Awards & Exhibition</a>
+      <a href="about.html">About Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Creative Projects</h2>
+      <p>
+        상상을 하나의 이야기로 발전시키는 창작 프로젝트 공간입니다.<br>
+        기획 단계부터 캐릭터 디자인, 세계관 구상,
+        작품 제작 과정을 기록합니다.
+      </p>
+    </section>
+
+    <div class="projects">
+
+      <!-- 프로젝트 01: 잊어버린 마법 -->
+      <article class="project">
+
+        <div class="project-header">
+          <span class="tag">PROJECT 01 · 기획 중</span>
+          <h3>잊어버린 마법</h3>
+          <p class="subtitle">
+            하나의 그림이, 다시 세상을 깨우는 이야기
+          </p>
+        </div>
+
+        <div class="description">
+          <p>
+            「잊어버린 마법」은 현재 구상 중인 판타지 창작 프로젝트입니다.
+            등장인물의 캐릭터 설정과 작품의 세계관을 시각적으로
+            구체화하며 이야기를 발전시키고 있습니다.
+          </p>
+          <p>
+            현재는 캐릭터 콘셉트 디자인과 포스터 제작을 통해
+            작품의 분위기와 방향성을 탐색하는 기획 단계입니다.
+          </p>
+        </div>
+
+        <div class="image-grid">
+
+          <div class="image-card">
+            <img
+              src="magic-poster.png"
+              alt="잊어버린 마법 콘셉트 포스터"
+              onclick="window.open(this.src, '_blank')">
+            <p>잊어버린 마법 — 콘셉트 포스터</p>
+          </div>
+
+          <div class="image-card">
+            <img
+              src="미르, 별빛 동화 안내자 설정화.png"
+              alt="미르 캐릭터 설정화"
+              onclick="window.open(this.src, '_blank')">
+            <p>미르(Mireu) — 별빛 동화 안내자</p>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- 다음 프로젝트가 생기면 위 article을 복사하여 추가할 수 있습니다. -->
+
+      <section class="future">
+        <h3>Next Creative Project</h3>
+        <p>
+          새로운 창작 프로젝트를 기획하고 있습니다.<br>
+          앞으로 이 공간에 새로운 이야기를 추가할 예정입니다.
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    DREAMTIME STUDIO · My AI Creative Gallery
+  </footer>
+
+</body>
+</html>
