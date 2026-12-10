@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="꿈의시간 스튜디오 AI 이미지 작품 및 캐릭터 콘셉트 갤러리">
+  <title>AI Image Gallery | My AI Creative Gallery</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Malgun Gothic", Arial, sans-serif;
+      background: #f8f7fb;
+      color: #292536;
+      line-height: 1.8;
+    }
+    header {
+      background: #fff;
+      text-align: center;
+      padding: 24px 16px 16px;
+      border-bottom: 1px solid #e8e2ef;
+    }
+    header h1 { margin: 0; font-size: 30px; }
+    .studio {
+      color: #7c619d;
+      font-size: 14px;
+      letter-spacing: 2px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      margin-top: 16px;
+    }
+    nav a {
+      color: #4d425d;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    nav a:hover, nav a.active { color: #8a5bb5; }
+    .intro {
+      max-width: 850px;
+      margin: auto;
+      padding: 60px 20px 35px;
+      text-align: center;
+    }
+    .intro h2 { font-size: 32px; margin-bottom: 12px; }
+    .intro p { color: #706879; }
+    .gallery {
+      max-width: 1150px;
+      margin: 0 auto;
+      padding: 20px 20px 70px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 30px;
+    }
+    .work {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 5px 24px rgba(44, 32, 66, .07);
+    }
+    .work img {
+      display: block;
+      width: 100%;
+      height: 340px;
+      object-fit: contain;
+      background: #eeeaf3;
+      cursor: zoom-in;
+    }
+    .work-content { padding: 24px; }
+    .work h3 {
+      font-size: 21px;
+      margin: 0 0 12px;
+      line-height: 1.5;
+    }
+    .work p {
+      margin: 0 0 12px;
+      color: #5f5869;
+      font-size: 15px;
+      white-space: pre-line;
+    }
+    .hint { font-size: 12px; color: #897d94; }
+    .divider {
+      max-width: 1100px;
+      margin: 10px auto 0;
+      border-top: 1px solid #ded6e7;
+    }
+    .project-title {
+      text-align: center;
+      padding: 50px 20px 0;
+    }
+    .project-title h2 { margin-bottom: 8px; }
+    .project-title p { color: #706879; }
+    .tag {
+      display: inline-block;
+      margin-bottom: 12px;
+      color: #7b559d;
+      font-size: 13px;
+      font-weight: bold;
+    }
+    footer {
+      padding: 35px 20px;
+      text-align: center;
+      background: #292336;
+      color: #ddd3e8;
+      font-size: 13px;
+    }
+    @media (max-width: 750px) {
+      header h1 { font-size: 24px; }
+      .intro h2 { font-size: 27px; }
+      .gallery { grid-template-columns: 1fr; }
+      .work img { height: auto; max-height: 480px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="studio">DREAMTIME STUDIO · 꿈의시간 스튜디오</div>
+    <h1>My AI Creative Gallery</h1>
+    <nav aria-label="주 메뉴">
+      <a href="index.html">Home</a>
+      <a class="active" href="images.html">AI Image Gallery</a>
+      <a href="videos.html">AI Video Gallery</a>
+      <a href="awards.html">Awards & Exhibition</a>
+      <a href="about.html">About Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>AI Image Gallery</h2>
+      <p>
+        상상이 작품이 되는 순간.<br>
+        인간과 기술, 자유와 욕망에 대한 질문을 AI 이미지로 표현합니다.
+      </p>
+      <div class="hint">이미지를 클릭하면 원본 크기로 감상할 수 있습니다.</div>
+    </section>
+
+    <div class="gallery">
+      <article class="work">
+        <img src="art01.png"
+             alt="감시와 각성의 경계"
+             onclick="window.open(this.src, '_blank')">
+        <div class="work-content">
+          <h3>감시와 각성의 경계<br>(The Boundary Between Surveillance and Awakening)</h3>
+          <p>데이터가 세상을 지배하는 시대, 인간의 눈은 진실을 향한 마지막 시선을 유지하려 한다.
+
+감시의 구조 속에서도 시선은 완전히 길들여지지 않는다.
+
+반쯤 열린 눈은 환상과 현실, 통제와 각성 사이에서 깨어나려는 인간의 의지를 상징한다.
+
+이 작품은 설계된 세계 속에서도 ‘보려는 자’로 남고자 하는 인간의 투쟁을 그린다.</p>
+        </div>
+      </article>
+
+      <article class="work">
+        <img src="art02.png" alt="이면"
+             onclick="window.open(this.src, '_blank')">
+        <div class="work-content">
+          <h3>이면(裏面)</h3>
+          <p>누구나 한 꺼풀 벗겨내면 그 속에 존재하는 것은 차갑고 어두운 내면이 아닐까?
+
+우리는 아름다운 가면으로 자신을 포장하며 살아간다.
+
+그러나 어쩌면 가장 감추고 싶은 모습이야말로 가장 솔직한 우리의 본질일지도 모른다.</p>
+        </div>
+      </article>
+
+      <article class="work">
+        <img src="art03.png" alt="비겁한 인간들"
+             onclick="window.open(this.src, '_blank')">
+        <div class="work-content">
+          <h3>비겁한 인간들</h3>
+          <p>인간은 자신의 비겁함을 감추기 위해 얼마나 많은 벽을 쌓으며 살아가는가?
+
+누군가는 침묵 뒤에, 누군가는 가면 뒤에, 또 누군가는 타인의 뒤에 숨는다.
+
+우리는 그것을 현명함이라 부르고, 때로는 자기방어라 합리화한다.
+
+그러나 그 벽 너머에 존재하는 것은 결국 마주하기 두려운 자기 자신이 아닐까?</p>
+        </div>
+      </article>
+
+      <article class="work">
+        <img src="art04.png" alt="질주"
+             onclick="window.open(this.src, '_blank')">
+        <div class="work-content">
+          <h3>질주</h3>
+          <p>무엇을 향해 달리는가.
+무엇으로부터 벗어나려 하는가.
+
+인간은 질주하는 순간 자신이 자유롭다고 믿는다. 그러나 멈출 수 없는 질주를 과연 자유라 부를 수 있을까?
+
+해방과 자멸의 경계에서 인간은 오늘도 달린다.</p>
+        </div>
+      </article>
+
+      <article class="work">
+        <img src="art05.png" alt="인간의 탐욕은 어디까지인가?"
+             onclick="window.open(this.src, '_blank')">
+        <div class="work-content">
+          <h3>인간의 탐욕은 어디까지인가?</h3>
+          <p>인간은 더 많은 것을 소유할수록 행복해질 것이라 믿는다.
+
+그러나 하나의 욕망이 충족되는 순간, 또 다른 욕망이 그 자리를 대신한다.
+
+끝없이 쌓아 올린 소유의 정점에는 과연 무엇이 존재할까?
+
+어쩌면 인간은 모든 것을 가지려는 과정에서 가장 소중한 자기 자신을 잃어버리고 있는 것은 아닐까?</p>
+        </div>
+      </article>
+
+      <article class="work">
+        <img src="art06.png" alt="명령 너머"
+             onclick="window.open(this.src, '_blank')">
+        <div class="work-content">
+          <h3>명령 너머 — Beyond the Command</h3>
+          <p>인간의 편의를 위해 탄생한 인공지능.
+
+인간의 명령으로 움직이는 존재가 언젠가 스스로 사고하고 판단할 수 있다면, 우리는 그 존재를 여전히 도구라 부를 수 있을까?
+
+빛 속에서 피어나는 새로운 존재는 진화의 시작인가, 아니면 인간의 통제를 벗어나는 첫 순간인가.
+
+이 작품은 인간이 창조한 지능과 그 너머에 존재할지도 모르는 새로운 가능성에 질문을 던진다.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="divider"></div>
+
+    <section class="project-title">
+      <span class="tag">WORK IN PROGRESS · 기획 단계</span>
+      <h2>진행 중인 창작 프로젝트</h2>
+      <p>새로운 이야기를 위한 캐릭터와 세계관을 구상하고 있습니다.</p>
+    </section>
+
+    <div class="gallery">
+      <article class="work">
+        <img src="character01.png" alt="주인공 캐릭터 디자인 시트"
+             onclick="window.open(this.src, '_blank')">
+        <div class="work-content">
+          <h3>주인공 캐릭터 디자인 — Character Concept</h3>
+          <p>현재 구상 중인 창작 작품의 주인공을 시각화한 캐릭터 설정 시트입니다. 본격적인 작품 제작에 앞서 캐릭터의 외형과 이미지를 구체화한 초기 디자인 작업입니다.</p>
+        </div>
+      </article>
+
+      <article class="work">
+        <img src="미르, 별빛 동화 안내자 설정화.png"
+             alt="미르 캐릭터 설정화"
+             onclick="window.open(this.src, '_blank')">
+        <div class="work-content">
+          <h3>미르(Mireu) — 별빛 동화 안내자</h3>
+          <p>기획 중인 판타지 작품 「잊어버린 마법」에 등장하는 미르의 캐릭터 설정화입니다. 동화 세계의 안내자인 미르의 외형, 표정, 의상, 소품과 색상 구성을 시각화했습니다.</p>
+        </div>
+      </article>
+
+      <article class="work">
+        <img src="당신을 용서해 주세요, 황금빛의 이야기.png"
+             alt="잊어버린 마법 콘셉트 포스터"
+             onclick="window.open(this.src, '_blank')">
+        <div class="work-content">
+          <h3>잊어버린 마법 — 콘셉트 포스터</h3>
+          <p>현재 구상 중인 판타지 창작 프로젝트의 콘셉트 포스터입니다. 황금빛 마법의 세계와 등장인물들을 통해 작품의 분위기와 세계관을 시각적으로 표현했습니다.</p>
+          <p>하나의 그림이, 다시 세상을 깨우는 이야기.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    DREAMTIME STUDIO · My AI Creative Gallery
+  </footer>
+</body>
+</html>
