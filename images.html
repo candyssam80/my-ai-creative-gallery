@@ -52,7 +52,7 @@
     .gallery {
       max-width: 1150px;
       margin: 0 auto;
-      padding: 20px 20px 70px;
+      padding: 20px 20px 35px;
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 30px;
@@ -101,6 +101,38 @@
       color: #7b559d;
       font-size: 13px;
       font-weight: bold;
+    }
+    .pagination {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 0 20px 70px;
+    }
+    .pagination button {
+      min-width: 42px;
+      padding: 9px 14px;
+      border: 1px solid #ded6e7;
+      border-radius: 999px;
+      background: #fff;
+      color: #4d425d;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .pagination button:hover:not(:disabled) {
+      border-color: #8a5bb5;
+      color: #8a5bb5;
+    }
+    .pagination button.active {
+      background: #8a5bb5;
+      border-color: #8a5bb5;
+      color: #fff;
+    }
+    .pagination button:disabled {
+      opacity: .4;
+      cursor: default;
     }
     footer {
       padding: 35px 20px;
@@ -235,10 +267,79 @@
 이 작품은 인간이 창조한 지능과 그 너머에 존재할지도 모르는 새로운 가능성에 질문을 던진다.</p>
         </div>
       </article>
+
+      <article class="work">
+        <img src="art07.png" alt="오만"
+             onclick="window.open(this.src, '_blank')">
+        <div class="work-content">
+          <h3>오만 (傲慢, Arrogance)</h3>
+          <p>자신의 능력을 과대평가하고 타인의 역량을 인정하지 않는 인간의 비대해진 자아를 표현했다.
+
+동등한 위치에서도 우월감을 드러내며 상대를 가르치려는 태도를 기괴한 형태와 파편화된 색채로 시각화했다.
+
+그로스의 풍자와 요른의 표현 기법을 현대미술로 재해석한 작품으로, 타인을 낮춤으로써 자신의 가치를 높이려는 인간의 심리적 모순을 담았다.</p>
+        </div>
+      </article>
     </div>
 
-   
+    <nav class="pagination" id="pagination" aria-label="갤러리 페이지"></nav>
+
   </main>
+
+  <script>
+    (function () {
+      var PER_PAGE = 6;
+      var works = Array.prototype.slice.call(document.querySelectorAll('.gallery .work'));
+      var totalPages = Math.max(1, Math.ceil(works.length / PER_PAGE));
+      var current = 1;
+      var nav = document.getElementById('pagination');
+
+      function render() {
+        works.forEach(function (work, i) {
+          var page = Math.floor(i / PER_PAGE) + 1;
+          work.style.display = page === current ? '' : 'none';
+        });
+
+        nav.innerHTML = '';
+
+        var prev = document.createElement('button');
+        prev.type = 'button';
+        prev.textContent = '이전';
+        prev.disabled = current === 1;
+        prev.addEventListener('click', function () { go(current - 1); });
+        nav.appendChild(prev);
+
+        for (var p = 1; p <= totalPages; p++) {
+          (function (page) {
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.textContent = page;
+            if (page === current) {
+              btn.className = 'active';
+              btn.setAttribute('aria-current', 'page');
+            }
+            btn.addEventListener('click', function () { go(page); });
+            nav.appendChild(btn);
+          })(p);
+        }
+
+        var next = document.createElement('button');
+        next.type = 'button';
+        next.textContent = '다음';
+        next.disabled = current === totalPages;
+        next.addEventListener('click', function () { go(current + 1); });
+        nav.appendChild(next);
+      }
+
+      function go(page) {
+        current = Math.min(totalPages, Math.max(1, page));
+        render();
+        document.querySelector('.gallery').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      render();
+    })();
+  </script>
 
   <footer>
     DREAMTIME STUDIO · My AI Creative Gallery
